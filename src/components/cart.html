@@ -1,0 +1,34 @@
+ <!-- Overlay -->
+    <div id="cartOverlay"
+        class="fixed inset-0 bg-black/50 z-40 opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+    <!-- Cart Drawer -->
+    <div id="cartContent" inert class="fixed top-0 end-0 h-full w-full sm:w-96 bg-[#FBF8F3] shadow-2xl z-50 flex flex-col
+           translate-x-full rtl:-translate-x-full transition-transform duration-300 ease-in-out">
+
+        <!-- Header -->
+        <div class="flex items-center justify-between px-6 py-5 border-b border-[#EFE7DA]">
+            <h3 class="font-serif text-2xl tracking-wide text-[#3A2C2C]">Your Cart</h3>
+            <button id="cartClose" aria-label="Close cart"
+                class="w-10 h-10 rounded-full flex items-center justify-center text-[#3A2C2C] hover:bg-[#EFE7DA] duration-300">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <!-- Items -->
+        <ul id="cartItems" class="flex-1 overflow-y-auto px-6 py-4 space-y-4">
+
+        </ul>
+
+        <!-- Footer -->
+        <div class="px-6 py-5 border-t border-[#EFE7DA] bg-white">
+            <div class="flex items-center justify-between mb-4">
+                <span class="uppercase tracking-[2px] text-sm text-gray-500">Total</span>
+                <span id="cartTotal" class="text-2xl font-bold text-[#C89B3C]"></span>
+            </div>
+            <a href="checkout.html"
+                class="block w-full text-center py-3 rounded-full bg-[#C89B3C] text-white uppercase tracking-widest hover:bg-[#8E6A09] duration-300">
+                Checkout
+            </a>
+        </div>
+    </div>

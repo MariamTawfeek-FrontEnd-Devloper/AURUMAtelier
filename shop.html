@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM Atelier | Shop</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Lora"', 'serif'],
+                        sans: ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <link rel="stylesheet" href="src/styles.css">
+
+</head>
+
+<body class="bg-[#FDFBF6] text-[#4A2B2B]">
+
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Shop Section -->
+    <section class="max-w-7xl mx-auto px-6 py-20 min-h-[60vh]">
+
+        <!-- Page Header -->
+        <div class="text-center mb-14">
+            <p class="text-[#B8860B] uppercase tracking-[5px] text-xs mb-4">
+                Our Collection
+            </p>
+
+            <h1 class="font-serif text-4xl md:text-5xl text-[#4A2B2B]">
+                Shop All
+            </h1>
+
+            <div class="w-16 h-[2px] bg-[#D4AF37] mx-auto mt-6"></div>
+
+            <p class="text-gray-500 mt-5 text-sm md:text-base">
+                Timeless pieces crafted in 18K gold.
+            </p>
+        </div>
+
+        <!-- Search -->
+        <div class="relative max-w-md mx-auto mb-8">
+            <i class="fa-solid fa-magnifying-glass absolute left-5 top-1/2 -translate-y-1/2 text-[#B8860B]"></i>
+            <input id="searchInput" aria-label="Sort products" type="text" placeholder="Search for a piece..."
+                class="w-full pl-12 pr-5 py-3 rounded-full border border-[#C8A14B] bg-white text-sm placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#C8A14B]/40">
+        </div>
+
+        <!-- Filters & Sort -->
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-6 mb-12">
+
+            <!-- Filter Buttons -->
+            <div id="filterButtons" class="flex flex-wrap justify-center gap-3 ">
+                <button data-category="all"
+                    class="filter-btn active px-6 py-2.5 rounded-full border border-[#C8A14B] text-xs uppercase tracking-[2px] transition-all duration-300 hover:bg-[#C8A14B] hover:text-white">
+                    All
+                </button>
+                <button data-category="rings"
+                    class="filter-btn px-6 py-2.5 rounded-full border border-[#C8A14B] text-xs uppercase tracking-[2px] transition-all duration-300 hover:bg-[#C8A14B] hover:text-white">
+                    Rings
+                </button>
+                <button data-category="necklaces"
+                    class="filter-btn px-6 py-2.5 rounded-full border border-[#C8A14B] text-xs uppercase tracking-[2px] transition-all duration-300 hover:bg-[#C8A14B] hover:text-white">
+                    Necklaces
+                </button>
+                <button data-category="bracelets"
+                    class="filter-btn px-6 py-2.5 rounded-full border border-[#C8A14B] text-xs uppercase tracking-[2px] transition-all duration-300 hover:bg-[#C8A14B] hover:text-white">
+                    Bracelets
+                </button>
+                <button data-category="earrings"
+                    class="filter-btn px-6 py-2.5 rounded-full border border-[#C8A14B] text-xs uppercase tracking-[2px] transition-all duration-300 hover:bg-[#C8A14B] hover:text-white">
+                    Earrings
+                </button>
+            </div>
+
+            <!-- Sort -->
+            <select id="sortSelect"
+                class="px-5 py-2.5 rounded-full border border-[#C8A14B] bg-white text-xs uppercase tracking-[2px] text-[#4A2B2B] cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#C8A14B]/40">
+                <option value="default">Sort By</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+
+        </div>
+
+        <!-- Products -->
+        <div id="shopContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+        </div>
+
+    </section>
+
+
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <!-- Cart -->
+    <div id="cart"></div>
+
+ <script type="module" src="src/component.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+nav li a {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: .5px;
+}
+
+.filter-btn.active{
+    background-color: #B8860B;
+    border-color: #B8860B;
+    color: #fff;
+}

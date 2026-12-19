@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM Atelier | Checkout</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Lora"', 'serif'],
+                        sans: ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <link rel="stylesheet" href="src/styles.css">
+
+</head>
+
+<body class="bg-[#FDFBF6] text-[#4A2B2B]">
+
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Checkout -->
+    <section class="max-w-7xl mx-auto px-6 py-16 min-h-[60vh]">
+        <h1 class="font-serif text-4xl text-[#4A2B2B] mb-10">Checkout</h1>
+
+        <div id="orderSuccess" class="hidden text-center py-20">
+            <h2 class="font-serif text-3xl text-[#4A2B2B]">Thank you for your order!</h2>
+            <p class="text-gray-400 mt-4">Your order has been confirmed.</p>
+            <a href="shop.html"
+                class="inline-block mt-8 px-9 py-4 rounded-full bg-[#B8860B] text-white text-xs uppercase tracking-[2px] hover:bg-[#8E6A09] duration-300">
+                Continue Shopping
+            </a>
+        </div>
+        <div id="checkoutContainer" class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+
+            <div id="shippingFormSection" class="lg:col-span-2 bg-white rounded-3xl border border-[#EFE7DA] p-8">
+                <h2 class="font-serif text-2xl text-[#3A2C2C] mb-6">Shipping Details</h2>
+
+                <form id="checkoutForm" novalidate class="space-y-5">
+                    <div>
+                        <label for="fullName" class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Full
+                            Name</label>
+                        <input type="text" id="fullName" name="fullName"
+                            class="w-full px-5 py-3 rounded-full border border-[#EFE7DA] focus:outline-none focus:border-[#C89B3C] duration-300">
+                        <p class="error-msg text-red-500 text-xs mt-1 hidden"></p>
+                    </div>
+
+                    <div>
+                        <label for="email"
+                            class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Email</label>
+                        <input type="email" id="email" name="email"
+                            class="w-full px-5 py-3 rounded-full border border-[#EFE7DA] focus:outline-none focus:border-[#C89B3C] duration-300">
+                        <p class="error-msg text-red-500 text-xs mt-1 hidden"></p>
+                    </div>
+
+                    <div>
+                        <label for="phone"
+                            class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Phone</label>
+                        <input type="tel" id="phone" name="phone"
+                            class="w-full px-5 py-3 rounded-full border border-[#EFE7DA] focus:outline-none focus:border-[#C89B3C] duration-300">
+                        <p class="error-msg text-red-500 text-xs mt-1 hidden"></p>
+                    </div>
+
+                    <div>
+                        <label for="address"
+                            class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Address</label>
+                        <input type="text" id="address" name="address"
+                            class="w-full px-5 py-3 rounded-full border border-[#EFE7DA] focus:outline-none focus:border-[#C89B3C] duration-300">
+                        <p class="error-msg text-red-500 text-xs mt-1 hidden"></p>
+                    </div>
+
+                    <div>
+                        <label for="city"
+                            class="block text-xs uppercase tracking-widest text-gray-400 mb-2">City</label>
+                        <input type="text" id="city" name="city"
+                            class="w-full px-5 py-3 rounded-full border border-[#EFE7DA] focus:outline-none focus:border-[#C89B3C] duration-300">
+                        <p class="error-msg text-red-500 text-xs mt-1 hidden"></p>
+                    </div>
+
+                    <button type="submit"
+                        class="block w-1/2 mx-auto py-3 rounded-full bg-[#C89B3C] text-white uppercase tracking-widest hover:bg-[#8E6A09] duration-300">
+                        Confirm Order
+                    </button>
+                </form>
+            </div>
+
+            <!-- Order Summary -->
+            <aside class="bg-white rounded-3xl border border-[#EFE7DA] p-6 h-fit">
+                <h2 class="font-serif text-2xl text-[#3A2C2C] mb-6">Order Summary</h2>
+
+                <ul id="checkoutItems" class="space-y-4"></ul>
+
+                <div class="flex items-center justify-between pt-5 mt-5 border-t border-[#EFE7DA]">
+                    <span class="uppercase tracking-[2px] text-sm text-gray-500">Total</span>
+                    <span id="checkoutTotal" class="text-2xl font-bold text-[#C89B3C]"></span>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <!-- Cart -->
+    <div id="cart"></div>
+
+ <script type="module" src="src/component.js"></script>
+</body>
+
+</html>

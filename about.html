@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM Atelier | About</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Lora"', 'serif'],
+                        sans: ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <link rel="stylesheet" href="src/styles.css">
+
+</head>
+
+<body class="bg-[#FDFBF6] text-[#4A2B2B]">
+
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- About -->
+    <section class="max-w-7xl mx-auto px-6 py-16 min-h-[60vh]">
+
+        <!-- Hero -->
+        <div class="max-w-4xl mx-auto px-6 py-20 text-center">
+            <p class="uppercase tracking-[4px] text-xs text-[#B8860B]">Since 2024</p>
+            <h1 class="font-serif text-5xl text-[#4A2B2B] mt-4">About AURUM Atelier</h1>
+            <p class="text-gray-500 mt-6 leading-relaxed">
+                AURUM Atelier crafts timeless pieces designed to be treasured, where every detail
+                is shaped with care and every piece tells a story of elegance.
+            </p>
+        </div>
+
+        <!-- Our Story -->
+        <div class="max-w-6xl mx-auto px-6 pb-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div
+                    class="bg-[#EFE7DA] rounded-3xl h-80 flex items-center justify-center text-[#B8860B] font-serif text-2xl">
+                    Our Story
+                </div>
+                <div>
+                    <h2 class="font-serif text-3xl text-[#4A2B2B]">Our Story</h2>
+                    <p class="text-gray-500 mt-6 leading-relaxed">
+                        AURUM began with a simple idea: luxury should feel personal. We bring together
+                        skilled artisans and carefully chosen materials to create pieces that last.
+                    </p>
+                    <p class="text-gray-500 mt-4 leading-relaxed">
+                        From the first sketch to the final polish, each piece is made to be worn,
+                        gifted, and remembered.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Our Values -->
+        <div class="max-w-6xl mx-auto px-6 pb-20">
+            <h2 class="font-serif text-3xl text-[#4A2B2B] text-center mb-12">Our Values</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl border border-[#EFE7DA] p-8 text-center">
+                    <i class="fa-regular fa-gem text-3xl text-[#C89B3C]"></i>
+                    <h3 class="font-serif text-xl text-[#3A2C2C] mt-5">Craftsmanship</h3>
+                    <p class="text-gray-400 mt-3 text-sm leading-relaxed">Every piece is made by hand with patience and
+                        precision.</p>
+                </div>
+                <div class="bg-white rounded-3xl border border-[#EFE7DA] p-8 text-center">
+                    <i class="fa-regular fa-star text-3xl text-[#C89B3C]"></i>
+                    <h3 class="font-serif text-xl text-[#3A2C2C] mt-5">Quality</h3>
+                    <p class="text-gray-400 mt-3 text-sm leading-relaxed">We choose materials that look beautiful and
+                        last for years.</p>
+                </div>
+                <div class="bg-white rounded-3xl border border-[#EFE7DA] p-8 text-center">
+                    <i class="fa-regular fa-heart text-3xl text-[#C89B3C]"></i>
+                    <h3 class="font-serif text-xl text-[#3A2C2C] mt-5">Elegance</h3>
+                    <p class="text-gray-400 mt-3 text-sm leading-relaxed">Simple, refined designs that never go out of
+                        style.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <!-- Cart -->
+    <div id="cart"></div>
+
+ <script type="module" src="src/component.js"></script>
+</body>
+
+</html>

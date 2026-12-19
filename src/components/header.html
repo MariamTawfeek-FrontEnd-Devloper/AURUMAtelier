@@ -1,0 +1,65 @@
+<!-- Navbar -->
+<nav
+    class="sticky top-0 z-50 bg-[#FDFBF6]/90 backdrop-blur-md border-b border-[#d8cfc2] px-4 sm:px-10 py-5 flex items-center justify-between">
+    <!-- Logo -->
+
+    <a href="index.html" aria-label="AURUM Atelier home" class="flex items-center gap-3 group shrink-0">
+        <div
+            class="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-[#B8860B] flex items-center justify-center text-[#B8860B] text-lg sm:text-xl font-bold transition duration-300 group-hover:bg-[#B8860B] group-hover:text-white">
+            A
+        </div>
+
+        <div>
+            <h2 class="font-serif text-xl sm:text-2xl tracking-[0.18em]">
+                AURUM
+            </h2>
+
+            <p class="text-[10px] uppercase tracking-[0.35em] text-gray-500">
+                Atelier
+            </p>
+        </div>
+
+    </a>
+
+
+    <!-- Links -->
+    <ul id="navbar-container" class="hidden lg:flex items-center gap-10 text-sm font-semibold tracking-widest">
+
+    </ul>
+
+    <!-- Right Side -->
+    <div class="flex items-center gap-4 sm:gap-5">
+
+      <a href="shop.html" aria-label="Search" class="hover:text-[#C8A14B] duration-300">
+            <i class="fa-solid fa-magnifying-glass text-lg"></i>
+        </a>
+
+       <a href="wishlist.html" id="wishListBtn" aria-label="Wishlist" class="relative hover:text-red-500 hover:scale-110 duration-300">
+            <i class="fa-regular fa-heart text-lg"></i>
+            <span id="wishListCount"
+                class="hidden absolute -top-2 -right-2 w-5 h-5 rounded-full bg-[#B8860B] text-white text-[10px] flex items-center justify-center">
+            </span>
+        </a>
+
+       <button id="cartBtn" aria-label="Open cart" class="relative hover:text-[#C8A14B] duration-300">
+
+            <i class="fa-solid fa-bag-shopping text-lg"></i>
+
+            <span id="cartCount"
+                class="hidden absolute -top-2 -right-2 w-5 h-5 rounded-full bg-[#B8860B] text-white text-[10px] flex items-center justify-center">
+            </span>
+
+        </button>
+
+       
+        <button id="menuBtn" class="lg:hidden text-2xl hover:text-[#C8A14B] duration-300" aria-label="Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+    <!-- Mobile Menu -->
+    <ul id="mobileMenu"
+        class="hidden lg:hidden absolute top-full left-0 w-full flex-col gap-6 px-10 py-8 bg-[#FDFBF6] border-b border-[#d8cfc2] shadow-lg text-sm font-semibold tracking-widest">
+    </ul>
+</nav>
